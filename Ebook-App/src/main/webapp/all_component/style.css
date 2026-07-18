@@ -1,0 +1,92 @@
+
+.bg-custom{
+     background-color:  #303f9f;
+}
+
+
+.navbar .nav-item:hover .nav-link{
+	background-color:white;
+	color: #303f9f ;
+	border-radius: 15px;
+}
+
+.nav-buttons a {
+  margin-right: 10px;
+}
+
+/*-------------------------------------------------------*/
+
+
+/* Footer */
+.footer {
+    background: linear-gradient(to right, #303f9f, #1a237e);
+    color: #fff;
+    padding: 50px 0 20px;
+}
+
+/* Logo */
+.footer-logo {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: #ddd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffc107;
+    padding-left: 6px;
+}
+
+/* Icons */
+.footer p i {
+    margin-right: 8px;
+}
+
+/* Social icons */
+.social-media a {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 18px;
+    color: #fff;
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-media a:hover {
+    background: #ffc107;
+    color: #000;
+    transform: scale(1.1);
+}
+
+/* Bottom */
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 30px;
+    padding-top: 10px;
+    font-size: 14px;
+}
+/* Space between icon and text */
+.footer-links i {
+    margin-right: 8px;
+}
+
+/* Heading icons */
+.footer h5 i {
+    margin-right: 8px;
+}
